@@ -22,7 +22,7 @@ My research develops and applies **GeoAI-driven frameworks** to address urban-sc
 * assessing the role of green and blue infrastructure in climate adaptation
 * developing data-driven approaches for sustainable urban planning
 
-Recent work combines **satellite data (optical, SAR, LiDAR)** with machine learning to examine urban heat, environmental exposure, and spatial inequalities across cities.
+Recent work combines **satellite data** with machine learning to examine urban heat, environmental exposure, and spatial inequalities across cities.
 
 ---
 
